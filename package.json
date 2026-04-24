@@ -14,7 +14,7 @@
     "serve": "npx --yes http-server@14 -p 8080 -c-1 .",
     "format": "prettier --write \"**/*.{html,css,js,json,md,yml,yaml}\"",
     "format:check": "prettier --check \"**/*.{html,css,js,json,md,yml,yaml}\"",
-    "lint:html": "html-validate \"**/*.html\" --ignore-path .gitignore",
+    "lint:html": "html-validate *.html",
     "lint": "npm run format:check && npm run lint:html",
     "validate": "npm run lint"
   },
