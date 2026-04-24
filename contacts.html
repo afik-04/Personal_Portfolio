@@ -3,31 +3,59 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Personal Folio</title>
+  <meta name="theme-color" content="#2B7DED">
+
+  <title>Contacts — Afraz Navbahorov</title>
+  <meta name="description" content="Get in touch with Afraz Navbahorov. Send a message, an email, or call to discuss web development projects and collaborations.">
+  <meta name="author" content="Afraz Navbahorov">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contacts — Afraz Navbahorov">
+  <meta property="og:description" content="Get in touch with Afraz Navbahorov to discuss web development projects and collaborations.">
+  <meta property="og:image" content="img/me.png">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contacts — Afraz Navbahorov">
+  <meta name="twitter:description" content="Get in touch with Afraz Navbahorov to discuss web development projects and collaborations.">
+  <meta name="twitter:image" content="img/me.png">
+
+  <link rel="canonical" href="contacts.html">
+  <link rel="icon" type="image/svg+xml" href="img/code.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&display=swap">
+
+  <link rel="preload" as="image" href="img/bg.jpg">
   <link rel="stylesheet" href="Css/style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
   <div class="page">
-    
+
     <!-- Header -->
     <header class="header">
       <div class="container">
         <div class="header-inner">
           <a class="header-brand" href="index.html">WEBDEVELOPER</a>
-          <div class="header-logo">
-            <img src="img/code.svg" alt="Logo" />
+          <div class="header-logo" aria-hidden="true">
+            <img src="img/code.svg" alt="" width="40" height="40" />
           </div>
-          <div class="header-nav">
+          <nav class="header-nav" aria-label="Primary">
             <a class="header-nav-link" href="index.html">Home</a>
             <a class="header-nav-link" href="about.html">About me</a>
-            <a class="header-nav-link active" href="contacts.html">Contacts</a>
-          </div>
+            <a class="header-nav-link active" href="contacts.html" aria-current="page">Contacts</a>
+          </nav>
         </div>
       </div>
     </header>
 
     <!-- Main Content -->
-    <div class="container">
+    <main id="main" class="container">
       <div class="content">
         <div class="content-header">
           <h1 class="title">Write me a <span>message</span></h1>
@@ -36,39 +64,43 @@
           </div>
         </div>
 
-        <form class="form" action="/" method="post">
+        <form class="form" action="/" method="post" aria-label="Contact form">
           <div class="form-group">
-            <input class="input" type="text" name="name" placeholder="Name" />
+            <label class="visually-hidden" for="form-name">Name</label>
+            <input class="input" id="form-name" type="text" name="name" placeholder="Name" required autocomplete="name" />
           </div>
           <div class="form-group">
-            <input class="input" type="email" name="email" placeholder="Email" />
+            <label class="visually-hidden" for="form-email">Email</label>
+            <input class="input" id="form-email" type="email" name="email" placeholder="Email" required autocomplete="email" />
           </div>
           <div class="form-group">
-            <input class="input" type="tel" name="tel" placeholder="Phone" />
+            <label class="visually-hidden" for="form-tel">Phone</label>
+            <input class="input" id="form-tel" type="tel" name="tel" placeholder="Phone" autocomplete="tel" />
           </div>
           <div class="form-group">
-            <textarea class="textarea" name="text" placeholder="Message"></textarea>
+            <label class="visually-hidden" for="form-text">Message</label>
+            <textarea class="textarea" id="form-text" name="text" placeholder="Message" required></textarea>
           </div>
           <div class="form-group">
             <button class="btn btn-full" type="submit">Send message</button>
           </div>
         </form>
       </div>
-    </div>
+    </main>
 
     <!-- Author image -->
-    <img class="author" src="img/me.png" alt="Afraz Navbahorov" />
+    <img class="author" src="img/me.png" alt="Portrait of Afraz Navbahorov" decoding="async" />
 
     <!-- Footer -->
     <footer class="footer">
       <div class="container">
         <div class="contacts">
-          <a class="contacts-link" href="mailto:anawbahorov@gmail.com">
-            <img class="contacts-icon" src="img/mail.svg" alt="Email icon" />
+          <a class="contacts-link" href="mailto:anawbahorov@gmail.com" aria-label="Email Afraz at anawbahorov@gmail.com">
+            <img class="contacts-icon" src="img/mail.svg" alt="" width="20" height="20" aria-hidden="true" />
             anawbahorov@gmail.com
           </a>
-          <a class="contacts-link" href="tel:+992500509405">
-            <img class="contacts-icon" src="img/tel.svg" alt="Phone icon" />
+          <a class="contacts-link" href="tel:+992500509405" aria-label="Call Afraz at +992 50 050 9405">
+            <img class="contacts-icon" src="img/tel.svg" alt="" width="20" height="20" aria-hidden="true" />
             +992 50 050 9405
           </a>
         </div>
@@ -76,5 +108,7 @@
     </footer>
 
   </div>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>
