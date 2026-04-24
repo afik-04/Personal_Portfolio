@@ -1,0 +1,20 @@
+{
+  "name": "Afraz Navbahorov — Web Developer",
+  "short_name": "Afraz",
+  "description": "Portfolio of Afraz Navbahorov, a web developer crafting fast, user-friendly websites.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#2B7DED",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "img/code.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

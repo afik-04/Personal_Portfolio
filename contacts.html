@@ -1,80 +1,216 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Personal Folio</title>
-  <link rel="stylesheet" href="Css/style.css" />
-</head>
-<body>
-  <div class="page">
-    
-    <!-- Header -->
-    <header class="header">
-      <div class="container">
-        <div class="header-inner">
-          <a class="header-brand" href="index.html">WEBDEVELOPER</a>
-          <div class="header-logo">
-            <img src="img/code.svg" alt="Logo" />
-          </div>
-          <div class="header-nav">
-            <a class="header-nav-link" href="index.html">Home</a>
-            <a class="header-nav-link" href="about.html">About me</a>
-            <a class="header-nav-link active" href="contacts.html">Contacts</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#2B7DED" />
+
+    <title>Contacts — Afraz Navbahorov</title>
+    <meta
+      name="description"
+      content="Contact Afraz Navbahorov — web developer. Email, phone, or send a message directly from the contact form."
+    />
+    <meta name="author" content="Afraz Navbahorov" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://afik-04.github.io/Personal_Portfolio/contacts.html" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Afraz Navbahorov" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://afik-04.github.io/Personal_Portfolio/contacts.html" />
+    <meta property="og:title" content="Contacts — Afraz Navbahorov" />
+    <meta
+      property="og:description"
+      content="Get in touch with Afraz Navbahorov — web developer. Email, phone or contact form."
+    />
+    <meta property="og:image" content="https://afik-04.github.io/Personal_Portfolio/img/me.png" />
+    <meta property="og:image:alt" content="Afraz Navbahorov" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Contacts — Afraz Navbahorov" />
+    <meta
+      name="twitter:description"
+      content="Get in touch with Afraz Navbahorov — web developer."
+    />
+    <meta name="twitter:image" content="https://afik-04.github.io/Personal_Portfolio/img/me.png" />
+
+    <link rel="icon" type="image/svg+xml" href="img/code.svg" />
+    <link rel="apple-touch-icon" href="img/code.svg" />
+    <link rel="manifest" href="site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&display=swap"
+    />
+
+    <link rel="stylesheet" href="Css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <div class="page">
+      <header class="header">
+        <div class="container">
+          <div class="header-inner">
+            <a class="header-brand" href="index.html" aria-label="Afraz Navbahorov — home">
+              WEBDEVELOPER
+            </a>
+            <div class="header-logo" aria-hidden="true">
+              <img src="img/code.svg" alt="" width="40" height="40" decoding="async" />
+            </div>
+            <nav class="header-nav" aria-label="Primary">
+              <a class="header-nav-link" href="index.html">Home</a>
+              <a class="header-nav-link" href="about.html">About me</a>
+              <a class="header-nav-link active" href="contacts.html" aria-current="page">
+                Contacts
+              </a>
+            </nav>
           </div>
         </div>
-      </div>
-    </header>
+      </header>
 
-    <!-- Main Content -->
-    <div class="container">
-      <div class="content">
-        <div class="content-header">
-          <h1 class="title">Write me a <span>message</span></h1>
-          <div class="text">
-            <p>Have a question or a proposal? Just send me a message, and I will get back to you shortly.</p>
+      <main class="container" id="main">
+        <section class="content" aria-labelledby="contacts-title">
+          <div class="content-header">
+            <h1 class="title" id="contacts-title">Write me a <span>message</span></h1>
+            <div class="text">
+              <p>
+                Have a question or a proposal? Just send me a message, and I will get back to you
+                shortly.
+              </p>
+            </div>
           </div>
+
+          <noscript>
+            <p class="form-note">
+              Your browser has JavaScript disabled. Please email me directly at
+              <a href="mailto:anawbahorov@gmail.com">anawbahorov@gmail.com</a>.
+            </p>
+          </noscript>
+
+          <form
+            class="form"
+            id="contact-form"
+            action="https://formspree.io/f/YOUR_FORM_ID"
+            method="post"
+            novalidate
+          >
+            <div class="form-group">
+              <label class="visually-hidden" for="name">Name</label>
+              <input
+                class="input"
+                id="name"
+                type="text"
+                name="name"
+                placeholder="Name"
+                autocomplete="name"
+                required
+                minlength="2"
+                maxlength="80"
+                aria-describedby="name-error"
+              />
+              <p class="form-error" id="name-error" role="alert"></p>
+            </div>
+            <div class="form-group">
+              <label class="visually-hidden" for="email">Email</label>
+              <input
+                class="input"
+                id="email"
+                type="email"
+                name="email"
+                placeholder="Email"
+                autocomplete="email"
+                required
+                aria-describedby="email-error"
+              />
+              <p class="form-error" id="email-error" role="alert"></p>
+            </div>
+            <div class="form-group">
+              <label class="visually-hidden" for="tel">Phone</label>
+              <input
+                class="input"
+                id="tel"
+                type="tel"
+                name="tel"
+                placeholder="Phone (optional)"
+                autocomplete="tel"
+                maxlength="30"
+              />
+            </div>
+            <div class="form-group">
+              <label class="visually-hidden" for="text">Message</label>
+              <textarea
+                class="textarea"
+                id="text"
+                name="text"
+                placeholder="Message"
+                required
+                minlength="10"
+                maxlength="2000"
+                aria-describedby="text-error"
+              ></textarea>
+              <p class="form-error" id="text-error" role="alert"></p>
+            </div>
+            <!-- Honeypot -->
+            <div class="hp" aria-hidden="true">
+              <label for="website">Leave this field empty</label>
+              <input id="website" type="text" name="_gotcha" tabindex="-1" autocomplete="off" />
+            </div>
+            <div class="form-group">
+              <button class="btn btn-full" type="submit" id="submit-btn">Send message</button>
+            </div>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+      </main>
+
+      <img
+        class="author"
+        src="img/me.png"
+        alt="Portrait of Afraz Navbahorov"
+        width="342"
+        height="600"
+        decoding="async"
+        loading="lazy"
+      />
+
+      <footer class="footer">
+        <div class="container">
+          <ul class="contacts">
+            <li>
+              <a class="contacts-link" href="mailto:anawbahorov@gmail.com">
+                <img
+                  class="contacts-icon"
+                  src="img/mail.svg"
+                  alt=""
+                  width="20"
+                  height="20"
+                  aria-hidden="true"
+                />
+                anawbahorov@gmail.com
+              </a>
+            </li>
+            <li>
+              <a class="contacts-link" href="tel:+992500509405">
+                <img
+                  class="contacts-icon"
+                  src="img/tel.svg"
+                  alt=""
+                  width="20"
+                  height="20"
+                  aria-hidden="true"
+                />
+                +992 50 050 9405
+              </a>
+            </li>
+          </ul>
         </div>
-
-        <form class="form" action="/" method="post">
-          <div class="form-group">
-            <input class="input" type="text" name="name" placeholder="Name" />
-          </div>
-          <div class="form-group">
-            <input class="input" type="email" name="email" placeholder="Email" />
-          </div>
-          <div class="form-group">
-            <input class="input" type="tel" name="tel" placeholder="Phone" />
-          </div>
-          <div class="form-group">
-            <textarea class="textarea" name="text" placeholder="Message"></textarea>
-          </div>
-          <div class="form-group">
-            <button class="btn btn-full" type="submit">Send message</button>
-          </div>
-        </form>
-      </div>
+      </footer>
     </div>
 
-    <!-- Author image -->
-    <img class="author" src="img/me.png" alt="Afraz Navbahorov" />
-
-    <!-- Footer -->
-    <footer class="footer">
-      <div class="container">
-        <div class="contacts">
-          <a class="contacts-link" href="mailto:anawbahorov@gmail.com">
-            <img class="contacts-icon" src="img/mail.svg" alt="Email icon" />
-            anawbahorov@gmail.com
-          </a>
-          <a class="contacts-link" href="tel:+992500509405">
-            <img class="contacts-icon" src="img/tel.svg" alt="Phone icon" />
-            +992 50 050 9405
-          </a>
-        </div>
-      </div>
-    </footer>
-
-  </div>
-</body>
+    <script src="js/contact-form.js" defer></script>
+  </body>
 </html>

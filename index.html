@@ -1,64 +1,165 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Folio</title>
-    <link rel="stylesheet" href="Css/style.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#2B7DED" />
+
+    <title>Afraz Navbahorov — Web Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Afraz Navbahorov — a web developer crafting fast, accessible, user-friendly websites with HTML, CSS, JavaScript, React and Vue."
+    />
+    <meta name="author" content="Afraz Navbahorov" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://afik-04.github.io/Personal_Portfolio/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Afraz Navbahorov" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://afik-04.github.io/Personal_Portfolio/" />
+    <meta property="og:title" content="Afraz Navbahorov — Web Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Portfolio of Afraz Navbahorov — a web developer crafting fast, accessible, user-friendly websites."
+    />
+    <meta property="og:image" content="https://afik-04.github.io/Personal_Portfolio/img/me.png" />
+    <meta property="og:image:alt" content="Afraz Navbahorov" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Afraz Navbahorov — Web Developer Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Afraz Navbahorov — a web developer crafting fast, accessible, user-friendly websites."
+    />
+    <meta name="twitter:image" content="https://afik-04.github.io/Personal_Portfolio/img/me.png" />
+
+    <!-- Icons & manifest -->
+    <link rel="icon" type="image/svg+xml" href="img/code.svg" />
+    <link rel="apple-touch-icon" href="img/code.svg" />
+    <link rel="manifest" href="site.webmanifest" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&display=swap"
+    />
+
+    <!-- Hero preload -->
+    <link rel="preload" as="image" href="img/bg.jpg" fetchpriority="high" />
+
+    <link rel="stylesheet" href="Css/style.css" />
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Afraz Navbahorov",
+        "url": "https://afik-04.github.io/Personal_Portfolio/",
+        "image": "https://afik-04.github.io/Personal_Portfolio/img/me.png",
+        "jobTitle": "Web Developer",
+        "email": "mailto:anawbahorov@gmail.com",
+        "telephone": "+992500509405",
+        "sameAs": ["https://github.com/afik-04"],
+        "knowsAbout": ["HTML", "CSS", "JavaScript", "React", "Vue"]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
     <div class="page">
-
-        <!-- Header -->
-        <header class="header">
-            <div class="container">
-                <div class="header-inner">
-                    <a class="header-brand" href="index.html">WEBDEVELOPER</a>
-                    <div class="header-logo">
-                        <img src="img/code.svg" alt="Logo">
-                    </div>
-                    <div class="header-nav">
-                        <a class="header-nav-link active" href="index.html">Home</a>
-                        <a class="header-nav-link" href="about.html">About me</a>
-                        <a class="header-nav-link" href="contacts.html">Contacts</a>
-                    </div>
-                </div>
-            </div>
-        </header>
-
-        <!-- Main Content -->
+      <header class="header">
         <div class="container">
-            <div class="content">
-                <div class="content-header">
-                    <h2 class="subtitle">My name is</h2>
-                    <h1 class="title">Afraz Navbahorov and I'm <span>Web Developer</span></h1>
-                </div>
-                <div class="text">
-                    <p>The true success of any web project isn't measured by the complexity of its code, but by how useful and convenient it is for the end-user. In my work, I always put the user experience first by creating thoughtful and responsive interfaces. I believe great technology should feel invisible, simply helping people achieve their goals.</p>
-                </div>
-                <a class="btn" href="contacts.html">Contact me</a>
+          <div class="header-inner">
+            <a class="header-brand" href="index.html" aria-label="Afraz Navbahorov — home">
+              WEBDEVELOPER
+            </a>
+            <div class="header-logo" aria-hidden="true">
+              <img src="img/code.svg" alt="" width="40" height="40" decoding="async" />
             </div>
+            <nav class="header-nav" aria-label="Primary">
+              <a class="header-nav-link active" href="index.html" aria-current="page">Home</a>
+              <a class="header-nav-link" href="about.html">About me</a>
+              <a class="header-nav-link" href="contacts.html">Contacts</a>
+            </nav>
+          </div>
         </div>
+      </header>
 
-        <!-- Author Image -->
-        <img class="author" src="img/me.png" alt="Afraz Navbahorov">
+      <main class="container" id="main">
+        <section class="content" aria-labelledby="hero-title">
+          <div class="content-header">
+            <p class="subtitle">My name is</p>
+            <h1 class="title" id="hero-title">
+              Afraz Navbahorov and I'm <span>Web Developer</span>
+            </h1>
+          </div>
+          <div class="text">
+            <p>
+              The true success of any web project isn't measured by the complexity of its code, but
+              by how useful and convenient it is for the end-user. In my work, I always put the user
+              experience first by creating thoughtful and responsive interfaces. I believe great
+              technology should feel invisible, simply helping people achieve their goals.
+            </p>
+          </div>
+          <a class="btn" href="contacts.html">Contact me</a>
+        </section>
+      </main>
 
-        <!-- Footer -->
-        <footer class="footer">
-            <div class="container">
-                <div class="contacts">
-                    <a class="contacts-link" href="mailto:anawbahorov@gmail.com">
-                        <img class="contacts-icon" src="img/mail.svg" alt="Email icon">
-                        anawbahorov@gmail.com
-                    </a>
-                    <a class="contacts-link" href="tel:+992500509405">
-                        <img class="contacts-icon" src="img/tel.svg" alt="Phone icon">
-                        +992500509405
-                    </a>
-                </div>
-            </div>
-        </footer>
+      <img
+        class="author"
+        src="img/me.png"
+        alt="Portrait of Afraz Navbahorov"
+        width="342"
+        height="600"
+        decoding="async"
+        fetchpriority="high"
+      />
 
+      <footer class="footer">
+        <div class="container">
+          <ul class="contacts">
+            <li>
+              <a class="contacts-link" href="mailto:anawbahorov@gmail.com">
+                <img
+                  class="contacts-icon"
+                  src="img/mail.svg"
+                  alt=""
+                  width="20"
+                  height="20"
+                  aria-hidden="true"
+                />
+                anawbahorov@gmail.com
+              </a>
+            </li>
+            <li>
+              <a class="contacts-link" href="tel:+992500509405">
+                <img
+                  class="contacts-icon"
+                  src="img/tel.svg"
+                  alt=""
+                  width="20"
+                  height="20"
+                  aria-hidden="true"
+                />
+                +992 50 050 9405
+              </a>
+            </li>
+          </ul>
+        </div>
+      </footer>
     </div>
-</body>
+  </body>
 </html>
