@@ -1,71 +1,144 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Personal Folio</title>
-  <link rel="stylesheet" href="Css/style.css" />
-</head>
-<body>
-  <div class="page">
-    
-    <!-- Header -->
-    <header class="header">
-      <div class="container">
-        <div class="header-inner">
-          <a class="header-brand" href="index.html">WEBDEVELOPER</a>
-          <div class="header-logo">
-            <img src="img/code.svg" alt="Logo" />
-          </div>
-          <nav class="header-nav">
-            <a class="header-nav-link" href="index.html">Home</a>
-            <a class="header-nav-link active" href="about.html">About me</a>
-            <a class="header-nav-link" href="contacts.html">Contacts</a>
-          </nav>
-        </div>
-      </div>
-    </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#2B7DED" />
 
-    <!-- Main Content -->
-    <main class="container">
-      <div class="content">
-        <div class="content-header">
-          <h1 class="title">Afraz<span> Navbahorov</span></h1>
+    <title>About — Afraz Navbahorov</title>
+    <meta
+      name="description"
+      content="About Afraz Navbahorov: philosophy, core technologies (HTML, CSS, JavaScript, React/Vue) and tools used to build modern, user-friendly web experiences."
+    />
+    <meta name="author" content="Afraz Navbahorov" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://afik-04.github.io/Personal_Portfolio/about.html" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Afraz Navbahorov" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://afik-04.github.io/Personal_Portfolio/about.html" />
+    <meta property="og:title" content="About — Afraz Navbahorov" />
+    <meta
+      property="og:description"
+      content="About Afraz Navbahorov: philosophy, technologies and tools used to build modern web experiences."
+    />
+    <meta property="og:image" content="https://afik-04.github.io/Personal_Portfolio/img/me.png" />
+    <meta property="og:image:alt" content="Afraz Navbahorov" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="About — Afraz Navbahorov" />
+    <meta
+      name="twitter:description"
+      content="About Afraz Navbahorov: philosophy, technologies and tools used to build modern web experiences."
+    />
+    <meta name="twitter:image" content="https://afik-04.github.io/Personal_Portfolio/img/me.png" />
+
+    <link rel="icon" type="image/svg+xml" href="img/code.svg" />
+    <link rel="apple-touch-icon" href="img/code.svg" />
+    <link rel="manifest" href="site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&display=swap"
+    />
+
+    <link rel="stylesheet" href="Css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <div class="page">
+      <header class="header">
+        <div class="container">
+          <div class="header-inner">
+            <a class="header-brand" href="index.html" aria-label="Afraz Navbahorov — home">
+              WEBDEVELOPER
+            </a>
+            <div class="header-logo" aria-hidden="true">
+              <img src="img/code.svg" alt="" width="40" height="40" decoding="async" />
+            </div>
+            <nav class="header-nav" aria-label="Primary">
+              <a class="header-nav-link" href="index.html">Home</a>
+              <a class="header-nav-link active" href="about.html" aria-current="page">About me</a>
+              <a class="header-nav-link" href="contacts.html">Contacts</a>
+            </nav>
+          </div>
         </div>
-        <div class="text">
-            <p>Hi! I'm a web developer who turns ideas into fast and user-friendly websites. My philosophy is simple: clean code, attention to detail, and a focus on the user experience. I strive to build digital products that are not just functional, but also intuitive and enjoyable to use.</p>
-            
-            <h3>Core Technologies:</h3>
-            <ul>
-                <li><strong>Frontend:</strong> HTML5, CSS3, JavaScript (ES6+), React/Vue.</li>
-                <li><strong>Tools:</strong> Git, Figma, Webpack.</li>
+      </header>
+
+      <main class="container" id="main">
+        <section class="content" aria-labelledby="about-title">
+          <div class="content-header">
+            <h1 class="title" id="about-title">Afraz<span> Navbahorov</span></h1>
+          </div>
+          <div class="text">
+            <p>
+              Hi! I'm a web developer who turns ideas into fast and user-friendly websites. My
+              philosophy is simple: clean code, attention to detail, and a focus on the user
+              experience. I strive to build digital products that are not just functional, but also
+              intuitive and enjoyable to use.
+            </p>
+
+            <h2 class="section-heading">Core Technologies</h2>
+            <ul class="skills">
+              <li><strong>Frontend:</strong> HTML5, CSS3, JavaScript (ES6+), React, Vue.</li>
+              <li><strong>Tools:</strong> Git, Figma, Webpack, Vite.</li>
             </ul>
 
-            <p>I'm open to new projects and exciting opportunities. Let's build something impressive together!</p>
-        </div>
-        </div>
-      </div>
-    </main>
+            <p>
+              I'm open to new projects and exciting opportunities. Let's build something impressive
+              together!
+            </p>
+          </div>
+        </section>
+      </main>
 
-    <!-- Author Image -->
-    <img class="author" src="img/me.png" alt="Afraz Navbahorov" />
+      <img
+        class="author"
+        src="img/me.png"
+        alt="Portrait of Afraz Navbahorov"
+        width="342"
+        height="600"
+        decoding="async"
+        loading="lazy"
+      />
 
-    <!-- Footer -->
-    <footer class="footer">
-      <div class="container">
-        <div class="contacts">
-          <a class="contacts-link" href="mailto:anawbahorov@gmail.com">
-            <img class="contacts-icon" src="img/mail.svg" alt="Mail icon" />
-            anawbahorov@gmail.com
-          </a>
-          <a class="contacts-link" href="tel:+992500509405">
-            <img class="contacts-icon" src="img/tel.svg" alt="Phone icon" />
-            +992 50 050 9405
-          </a>
+      <footer class="footer">
+        <div class="container">
+          <ul class="contacts">
+            <li>
+              <a class="contacts-link" href="mailto:anawbahorov@gmail.com">
+                <img
+                  class="contacts-icon"
+                  src="img/mail.svg"
+                  alt=""
+                  width="20"
+                  height="20"
+                  aria-hidden="true"
+                />
+                anawbahorov@gmail.com
+              </a>
+            </li>
+            <li>
+              <a class="contacts-link" href="tel:+992500509405">
+                <img
+                  class="contacts-icon"
+                  src="img/tel.svg"
+                  alt=""
+                  width="20"
+                  height="20"
+                  aria-hidden="true"
+                />
+                +992 50 050 9405
+              </a>
+            </li>
+          </ul>
         </div>
-      </div>
-    </footer>
-
-  </div>
-</body>
+      </footer>
+    </div>
+  </body>
 </html>

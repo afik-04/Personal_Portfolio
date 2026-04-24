@@ -1,0 +1,25 @@
+{
+  "name": "personal-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio website of Afraz Navbahorov — static HTML/CSS site.",
+  "homepage": "https://afik-04.github.io/Personal_Portfolio/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/afik-04/Personal_Portfolio.git"
+  },
+  "author": "Afraz Navbahorov <anawbahorov@gmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "serve": "npx --yes http-server@14 -p 8080 -c-1 .",
+    "format": "prettier --write \"**/*.{html,css,js,json,md,yml,yaml}\"",
+    "format:check": "prettier --check \"**/*.{html,css,js,json,md,yml,yaml}\"",
+    "lint:html": "html-validate *.html",
+    "lint": "npm run format:check && npm run lint:html",
+    "validate": "npm run lint"
+  },
+  "devDependencies": {
+    "html-validate": "^9.0.0",
+    "prettier": "^3.3.3"
+  }
+}
